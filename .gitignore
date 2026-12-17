@@ -1,0 +1,22 @@
+# Salidas de compilacion
+Win32/
+Win64/
+Android/
+Android64/
+*.exe
+*.apk
+*.aab
+*.dcu
+*.map
+*.drc
+*.rsm
+
+# Archivos temporales del IDE
+__history/
+__recovery/
+*.identcache
+*.local
+*.dsk
+*.stat
+*.tvsconfig
+*.~*

@@ -1,0 +1,17 @@
+object frmMain: TfrmMain
+  Left = 0
+  Top = 0
+  Caption = 'ClipShort'
+  ClientHeight = 680
+  ClientWidth = 440
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnCloseQuery = FormCloseQuery
+  OnResize = FormResize
+  OnShow = FormShow
+  OnKeyUp = FormKeyUp
+  DesignerMasterStyle = 0
+end
